@@ -1,0 +1,82 @@
+name: Bug report
+description: Something in Speechify for Linux doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues here are public.** Don't paste what you dictated, your email address, your account ID, tokens or anything else private. Billing and account problems go to Speechify support instead (see the links on the previous page).
+
+        If you opened this from the app (Settings › Help & About › Report an issue on GitHub, or Report a problem), the setup fields below are already filled in.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you were trying to do, and what went wrong. Describe it in your own words; don't paste dictated text.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can make it happen again, how?
+      placeholder: |
+        1. Open …
+        2. Hold Right Alt and say …
+        3. …
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings › Help & About › App version, or `speechifyctl --version`.
+      placeholder: 1.0.0 (abc1234)
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution
+      placeholder: Ubuntu 24.04.1 LTS
+    validations:
+      required: true
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop
+      description: The desktop or window manager, and the compositor if it's another one.
+      placeholder: GNOME, KDE, sway, Hyprland …
+    validations:
+      required: true
+  - type: input
+    id: session
+    attributes:
+      label: Session type
+      placeholder: wayland or x11
+  - type: input
+    id: install
+    attributes:
+      label: How you installed it
+      placeholder: .deb package, .rpm package, Arch package, AppImage, Portable tarball (install.sh), Nix, Other
+  - type: input
+    id: reference
+    attributes:
+      label: Dictation reference
+      description: Filled in when you report a dictation from the app (the pill's Report this, or History's Report issue). Leave it as it is.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: |
+        Attach the zip from Report a problem › Save diagnostics, or from `speechifyctl diagnostics save --for-issue`. It has your logs and setup, not your dictations, but check it before you attach it.
+        Don't attach the zip from Help & About › This computer › Save diagnostics: with History on it has your recent dictations.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue has no dictated text, email address, account ID or token in it.
+          required: true
