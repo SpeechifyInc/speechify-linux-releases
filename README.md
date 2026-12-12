@@ -2,6 +2,10 @@
 
 Speechify voice typing for Linux. Hold **Right Alt** and speak, and your words are typed into whatever field has the focus. **Right Alt+Space** starts hands-free dictation, and **Escape** cancels. History keeps your recent dictations so you can copy or paste one again, and read aloud reads the text you select in any app.
 
+https://github.com/user-attachments/assets/5561ba9c-afac-41df-a0ec-26ad86c5365e
+
+[Watch the 74-second demo](https://github.com/user-attachments/assets/5561ba9c-afac-41df-a0ec-26ad86c5365e) if the video doesn't play here.
+
 Download it from the [latest release](https://github.com/SpeechifyInc/speechify-linux-releases/releases/latest). This repository holds the signed packages, the release notes and the source of the bundled libraries. The app's source code isn't public.
 
 - [Install](#install)
