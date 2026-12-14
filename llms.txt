@@ -1,0 +1,17 @@
+# Speechify for Linux
+
+> Speechify voice typing for Linux: hold a key, speak, and the words are typed into the focused field. This repository holds the signed release files (deb, rpm, Arch package, AppImage, portable tarball), the release notes and the issue tracker. The app's source code isn't public.
+
+## Install
+
+- [INSTALL-FOR-AGENTS.md](https://github.com/SpeechifyInc/speechify-linux-releases/blob/main/INSTALL-FOR-AGENTS.md): step-by-step install and setup for an AI assistant with a shell on the user's computer, with checks and the points where it must ask the user
+- [README.md](https://github.com/SpeechifyInc/speechify-linux-releases/blob/main/README.md): install, verify, update and remove, for people
+- [DESKTOPS.md](https://github.com/SpeechifyInc/speechify-linux-releases/blob/main/DESKTOPS.md): shortcut setup on each desktop and window manager
+
+## Releases
+
+- [Latest release](https://github.com/SpeechifyInc/speechify-linux-releases/releases/latest): the files, `SHA256SUMS`, `SHA256SUMS.sig` and `speechify-release-key.asc` (fingerprint D5BD 4F67 4746 CABD 8A99  5990 5549 E070 EA67 19AA)
+
+## Optional
+
+- [Issues](https://github.com/SpeechifyInc/speechify-linux-releases/issues): bug reports; issues are public, so no dictated text, emails or tokens

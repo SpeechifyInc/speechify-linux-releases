@@ -18,6 +18,8 @@ Download it from the [latest release](https://github.com/SpeechifyInc/speechify-
 
 Each release has a file for each system below. Its release notes give the exact command for every file. In the commands, `<version>` is the release's version (for example `1.0.0`), `<release>` is the distribution release the package was built for, and `<arch>` its architecture. Run the command in the folder you downloaded the file to.
 
+To have an AI assistant (Claude, ChatGPT and others) install and set it up, point it to [INSTALL-FOR-AGENTS.md](INSTALL-FOR-AGENTS.md): the same steps, written for it to run and check, with the points where it must ask you.
+
 | System | File |
 |---|---|
 | Debian 12 and 13, Ubuntu 22.04 and 24.04 | `.deb` (`debian12`, `debian13`, `ubuntu22.04`, `ubuntu24.04`) |
@@ -86,7 +88,7 @@ It installs into `~/.local`. Remove it with `~/.local/opt/speechify-stt/uninstal
 
 ### Read-only systems
 
-On SteamOS, Vanilla OS, Endless OS and other systems that can't add packages, use the AppImage or the portable tarball.
+On SteamOS, Vanilla OS, Endless OS, Fedora Atomic (Silverblue, Kinoite, Bazzite, Bluefin, Aurora), openSUSE Aeon and other systems that can't add packages the usual way, use the AppImage or the portable tarball. NixOS runs them only with `programs.nix-ld` or `appimage-run`; there is no Nix package for the public release.
 
 ### Updating
 
