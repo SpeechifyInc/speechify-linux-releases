@@ -244,9 +244,10 @@ Lines you'll often see, and what to do:
 
 | Line | What to do |
 |---|---|
-| `Sign-in links: Sign-in links aren't set up` | Run `speechifyctl fix-sign-in-links` (no `sudo`; it makes Speechify the handler of `speechify://` links in the user's `~/.config/mimeapps.list`). Tell the user. |
+| `Sign-in links: Sign-in links aren't set up` | Run `speechifyctl fix-sign-in-links` (no `sudo`; it makes Speechify the handler of `speechify://` links in the user's `~/.config/mimeapps.list`). Tell the user. Versions before 1.0.1 show this line after every package install, even when sign-in links already work; the command is harmless then too. |
 | `global shortcuts: … the running service got no shortcuts` on GNOME 48+ or KDE | Expected until the user confirms the shortcuts in onboarding (Step 9). |
-| `global shortcuts: no GlobalShortcuts portal …`, `keyboard access (evdev)` | Step 8. On a window manager the doctor suggests pasting the lines of `speechifyctl sway-config` (or the like) into the config; `speechifyctl setup` (Step 8) does that for you, and can undo it. |
+| `global shortcuts: no GlobalShortcuts portal …`, `keyboard access (evdev)` | Step 8. On a window manager the fix is `speechifyctl setup` (versions before 1.0.1 suggest pasting the lines `speechifyctl sway-config` or `hyprland-config` prints instead; `setup` does that for you, and can undo it). |
+| `voice typing service: … although Launch at startup is off` | Versions before 1.0.1 show it when the doctor runs before Speechify has started once. Run Step 6, then the doctor again; it goes away. |
 | `tray icon` | Optional. Ask the user whether they want the tray icon: on GNOME it needs a package and an extension, on a window manager a tray in the bar. |
 | `Over other apps` on GNOME Wayland | Nothing to install: a few reading features need an X11 session. Tell the user. |
 | `clipboard: no data-control protocol` | Nothing to do: Speechify uses `wl-copy` and `wl-paste` instead. |
